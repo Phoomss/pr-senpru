@@ -235,6 +235,26 @@
         </div>
     </section>
 
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">กิจกรรม</h2>
+            <div class="row g-4">
+                @foreach ($activities as $activity)
+                    <div class="col-lg-4">
+                        <div class="info-card">
+                            <h3 class="info-title">{{ $activity->title_th }}</h3>
+                            <p class="info-value">{{ $activity->descript_th }}</p>
+                            <div class="info-item">
+                                <span class="info-label">วันที่:</span>
+                                <span class="info-value">{{ $activity->activity_date }}</span>
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
