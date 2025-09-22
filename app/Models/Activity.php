@@ -14,4 +14,14 @@ class Activity extends Model
         'descript_th',
         'activity_date',
     ];
+    
+    public function program()
+    {
+        return $this->belongsTo(Program::class, 'program_id', 'program_id');
+    }
+    
+    public function media()
+    {
+        return $this->morphMany(Media::class, 'mediaable');
+    }
 }

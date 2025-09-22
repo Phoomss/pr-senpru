@@ -5,6 +5,13 @@ use App\Http\Controllers\PublicController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ProgramController;
 use App\Http\Controllers\ActivityController;
+use App\Http\Controllers\CareerOpportunityController;
+use App\Http\Controllers\FacultyMemberController;
+use App\Http\Controllers\LaboratoryController;
+use App\Http\Controllers\StudentWorkController;
+use App\Http\Controllers\AlumnusController;
+use App\Http\Controllers\VideoController;
+use App\Http\Controllers\MediaController;
 
 
 // Public routes
@@ -24,4 +31,11 @@ Route::middleware('auth')->group(function () {
 	Route::post('program', [ProgramController::class, 'update'])->name('program.update');
 
     Route::resource('activities', ActivityController::class);
+    Route::resource('career-opportunities', CareerOpportunityController::class);
+    Route::resource('faculty-members', FacultyMemberController::class);
+    Route::resource('laboratories', LaboratoryController::class);
+    Route::resource('student-works', StudentWorkController::class);
+    Route::resource('alumni', AlumnusController::class);
+    Route::resource('videos', VideoController::class);
+    Route::resource('media', MediaController::class);
 });
